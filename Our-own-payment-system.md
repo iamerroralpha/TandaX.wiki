@@ -2,8 +2,6 @@ As you may know, I am convinced that developing a payment system is vital for th
 
 The faster we develop this payment system, the faster we will be enjoying the benefits of it; it will be painful, and it will be an expensive and risky investment, but it is worth the try.
 
-I began with this:
+I am keeping all the informatin of my research here:
 
-[GitHub](https://github.com/)
-
-https://www.ecommercewiki.org/Slide:20150806_-_Payment_Systems_Architecture
+1. [Architecture of the payment systems] (https://www.ecommercewiki.org/Slide:20150806_-_Payment_Systems_Architecture)
