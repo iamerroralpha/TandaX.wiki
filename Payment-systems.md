@@ -6,7 +6,11 @@ There is an API that allows the user to make charges in the establishment and ge
 * Fixed 10 MXN to OXXO
 * 3.5% of the ammount
 * IVA 
-(we don't know if the IVA is calculated to the 3.5% (that would make a total of 4.06%) or to the total ammount charged (that would make a total of 4.06% of the total ammount plus 1.6 MXN
+According  to the above information, we can have to different schemes:
+1. The IVA is calculated only to the 3.5% (that would make a total of 4.06%)
+1. The total ammount charged (4.06% of the total ammount) plus (1.6 MXN- the tax of the 10MXN).
 
+To put an example, if a user makes a 100 MXN transaction, we can have two different results:
 
-**The referenced payment system is expensive**
+1. We would have 95.94 MXN minus the 10 MXN as comission, having a total of 85.94 MXN.
+1. We would have 95.94 MXN minus the 11.6 MXN as a comission, having a total of 84.34 MXN.
