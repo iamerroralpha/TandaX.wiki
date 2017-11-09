@@ -14,3 +14,5 @@ To put an example, if a user makes a 100 MXN transaction, we can have two differ
 
 1. We would have 95.94 MXN minus the 10 MXN as comission, having a total of 85.94 MXN.
 1. We would have 95.94 MXN minus the 11.6 MXN as a comission, having a total of 84.34 MXN.
+
+This scheme can take over 15% of the savings' total ammount, and there is no low risk instrument that can refund that, and much less with the loquitidy we want to have.
