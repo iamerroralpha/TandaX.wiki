@@ -5,4 +5,3 @@ The faster we develop this payment system, the faster we will be enjoying the be
 I am keeping all the informatin of my research here:
 
 1. [Architecture of the payment sistems](https://www.ecommercewiki.org/Slide:20150806_-_Payment_Systems_Architecture/)
-2. [API of banwire](https://github.com/banwire/api-js/)
