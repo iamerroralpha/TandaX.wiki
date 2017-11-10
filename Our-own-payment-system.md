@@ -30,3 +30,5 @@ I am keeping all the informatin of my research here:
 **[Mastercard](https://developer.mastercard.com/apis) and [VISA](https://developer.visa.com/) have their own apis:**
 
 Nevertheless, the use of their platform is directed **to credit and debit cards**, not exactly to an **account** that allows you to transfer money from a consumer's account to the company's one
+
+Also, this APIs are made to connecton with the main services of these two providers, that charge a percentual ammount of each transaction.
