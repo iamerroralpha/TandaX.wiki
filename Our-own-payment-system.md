@@ -27,3 +27,6 @@ I am keeping all the informatin of my research here:
 10. The "CC Network" sends the funds to the Merchant’s Bank. Within two to four business days the "Merchant’s Bank" will deposit the funds in the Merchant's bank account. That is called the settlement process. 
 
 
+**[Mastercard](https://developer.mastercard.com/apis) and [VISA](https://developer.visa.com/) have their own apis:**
+
+Nevertheless, the use of their platform is directed **to credit and debit cards**, not exactly to an **account** that allows you to transfer money from a consumer's account to the company's one
