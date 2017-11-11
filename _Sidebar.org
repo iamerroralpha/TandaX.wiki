@@ -1,4 +1,4 @@
-* [[https://github.com/iamerroralpha/TandaX/wiki][Menu]]
+* [[https://github.com/iamerroralpha/TandaX/wiki][Home]]
 ** Arturo
 *** [[https://github.com/iamerroralpha/TandaX/wiki/Back-to-the-basics][Back to the Basics]]
 *** [[https://github.com/iamerroralpha/TandaX/wiki/Our-own-payment-system][Our own payment system]]
