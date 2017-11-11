@@ -3,4 +3,4 @@
 *** [[https://github.com/iamerroralpha/TandaX/wiki/Back-to-the-basics][Back to the Basics]]
 *** [[https://github.com/iamerroralpha/TandaX/wiki/Our-own-payment-system][Our own payment system]]
 *** [[https://github.com/iamerroralpha/TandaX/wiki/Payment-systems][Payment Systems]]
-***[[https://github.com/iamerroralpha/TandaX/wiki/Target-market][Target Market]]
+*** [[https://github.com/iamerroralpha/TandaX/wiki/Target-market][Target Market]]
