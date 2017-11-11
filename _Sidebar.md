@@ -1,1 +1,1 @@
-* Menu 
+* [Menu](https://github.com/iamerroralpha/TandaX/wiki)
