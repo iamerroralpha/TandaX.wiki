@@ -1,0 +1,1 @@
+today I had what I think it is  good idea, we have tried to sell tandax to the general population, but it has made our startup slow down in disappointing manners; today I thought, what if we take a diferet niche of the market and sell the product to companies that have a savings bond? and let them use the treasury bonds as a financial thing?
